@@ -27,7 +27,7 @@ do projeto, implementou-se observador senoidal e reestruturou o controlador PI p
 ## Estrutura do Repositório
 * [`/firmware`](./firmware) — Código-fonte embarcado (C/C++ para ESP32)
 * [`/matlab`](./matlab) — Scripts de identificação de sistemas (PRBS), discretização e simulação
-* [`/docs`](./docs) — Relatório técnico em PDF (LaTeX) e diagramas
+* [`/docs`](./docs) — Relatório técnico em PDF (LaTeX), Datasheets e Roteiros
 * [`/imagens`](./imagens) — Fotos da bancada e gráficos de resposta temporal
 * [`/elétrica`](./elétrica) — Fotos do circuito e esquemáticos eletricos
 
