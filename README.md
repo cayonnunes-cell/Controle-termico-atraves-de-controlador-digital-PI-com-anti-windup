@@ -35,3 +35,9 @@ do projeto, implementou-se observador senoidal e reestruturou o controlador PI p
 * [Relatório Técnico Completo (PDF)](./docs/relatorio_controle_digital.pdf)
 * [Roteiros (1 e 2)](./docs/roteiros)
 * [Datasheets utilizados](./docs/datasheets)
+## Referências Bibliográficas
+
+* **FRANKLIN, G. F.; POWELL, J. D.; WORKMAN, M. L.** *Digital Control of Dynamic Systems*. 3rd ed. Menlo Park: Addison-Wesley, 1998. *(Controle Digital, discretização, espaço de estados e projeto de observadores)*
+* **NISE, N. S.** *Engenharia de Sistemas de Controle*. 7ª ed. Rio de Janeiro: LTC, 2017. *(Modelagem de sistemas dinâmicos, resposta transitória e análise de estabilidade)*
+* **ALEXANDER, C. K.; SADIKU, M. N. O.** *Fundamentos de Circuitos Elétricos*. 5ª ed. Porto Alegre: AMGH, 2013. *(Análise de circuitos, potência e transitórios)*
+* **SEDRA, A. S.; SMITH, K. C.** *Microeletrônica*. 5ª ed. São Paulo: Pearson Prentice Hall, 2007. *(Condicionamento de sinais, amplificadores operacionais e eletrônica analógica)*
