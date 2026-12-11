@@ -13,7 +13,7 @@ do projeto, implementou-se observador senoidal e reestruturou o controlador PI p
 * $T_P$ (Tempo de pico) [s] = 25 (Especificação apenas do sistema sem observador senoidal)
 * $T_r$ (Tempo de resposta) [s] = 25 (Especificação apenas do sistema com observador senoidal)
 * $\omega_0$ [rad/s] = 0.065 (Ambos)
-* $T_se$ (Tempo de acomodação) [s] < 100 (Apenas sistema com observador senoidal)
+* $T_{se}$ (Tempo de acomodação) [s] < 100 (Apenas sistema com observador senoidal)
 * $T_s = \frac{T_d}{2}$ [s] (Ambos)
 
 ## Etapas e Progresso
