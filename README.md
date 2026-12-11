@@ -14,7 +14,7 @@ do projeto, implementou-se observador senoidal e reestruturou o controlador PI p
 * $T_r$ (Tempo de resposta) [s] = 25 (Especificação apenas do sistema com observador senoidal)
 * $\omega_0$ [rad/s] = 0.065 (Ambos)
 * $T_se$ (Tempo de acomodação) [s] < 100 (Apenas sistema com observador senoidal)
-* $T_s& = \frac{T_d}{2} [s] (Ambos)
+* $T_s = \frac{T_d}{2}$ [s] (Ambos)
 
 ## Etapas e Progresso
 - [x] Montagem da bancada e condicionamento de sinal do sensor
