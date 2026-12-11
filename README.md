@@ -10,9 +10,11 @@ do projeto, implementou-se observador senoidal e reestruturou o controlador PI p
 ## Requisitos do Sistema (Para sistema sem observador senoidal e com observador senoidal)
 * P.O. [ºC] = 55 (Ambos)
 * MP [%] = 15 (Para sistema sem observador senoidal) e 10 (Para sistema com observador senoidal)
-* $T_P$ [s] = 25 (Especificação apenas do sistema sem observador senoidal)
-* $T_r$ [s] = 25 (Especificacao apenas do sistema com observador senoidal)
+* $T_P$ (Tempo de pico) [s] = 25 (Especificação apenas do sistema sem observador senoidal)
+* $T_r$ (Tempo de resposta) [s] = 25 (Especificação apenas do sistema com observador senoidal)
 * $\omega_0$ [rad/s] = 0.065 (Ambos)
+* $T_se$ (Tempo de acomodação) [s] < 100 (Apenas sistema com observador senoidal)
+* $T_s& = \frac{T_d}{2} [s] (Ambos)
 
 ## Etapas e Progresso
 - [x] Montagem da bancada e condicionamento de sinal do sensor
