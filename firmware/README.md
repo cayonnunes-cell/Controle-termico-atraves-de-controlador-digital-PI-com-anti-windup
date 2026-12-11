@@ -1,7 +1,10 @@
-# Scripts de Ensaios na bancada (Firmware ESP32)
+# Scripts de Ensaios na bancada C/C++ (Firmware ESP32)
 
 Esta pasta contém os códigos utilizados para implementação dos controladores, observador, anti-windup, ponto de operacao e demais requerimentos no microcontrolador ESP32.
-Todos os códigos de firmware utilizam atenuação 0 dB do ADC da ESP32 (resolução 12 bits distribuída em ~1.1 V, *analogSetAttenuation(ADC_0db);*) para acomodar a excursão de tensão do sensor de temperatura LM35DZ (0.0-1.0 V).
+Todos os códigos de firmware utilizam atenuação 0 dB do ADC da ESP32 (resolução 12 bits distribuída em ~1.1 V, *analogSetAttenuation(ADC_0db);*) para acomodar a excursão de tensão do sensor de temperatura LM35DZ (0.0-1.0 V), ADC e PWM* configurados
+para 12 bits. Todos os scripts foram desenvolvidos
+utilizando a Arduino IDE e a placa ESP32 DevKit.
+*exceção do código `CDig_controlador_aumentado_observador_16Bits.ino` uqe utiliza PWM de 16 Bits com o devido truncamento de variavel.
 ## Arquivos
 * `obtencao_PO_u_medio.ino` — Firmware para tentativa e erro na definição no sinal de controle $u_{PO}$ para o ponto de operação especificado de 55 graus Celsius, o codigo aplica diretamente o sinal PWM nos resistores de aquecimento e o comportamento foi monitorado ate se obter o valor para manter
   sistema em 55 graus estavel.
