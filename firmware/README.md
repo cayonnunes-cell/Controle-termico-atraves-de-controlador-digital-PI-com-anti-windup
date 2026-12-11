@@ -18,10 +18,10 @@ utilizando a Arduino IDE e a placa ESP32 DevKit.
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="./imagens/espressif_logo.png" alt="Espressif" height="50">
+      <img src="./imagens/logo_espressif.png" alt="Espressif" height="50">
     </td>
     <td align="center" valign="middle">
-      <img src="./imagens/arduino_ide_logo.png" alt="Arduino" height="45">
+      <img src="./imagens/logo_arduinoIDE.png" alt="Arduino" height="45">
     </td>
   </tr>
 </table>
