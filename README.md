@@ -12,7 +12,8 @@ Sistema de controle em malha fechada desenvolvido para a disciplina de **Control
 - [x] Identificação da planta térmica via sinal PRBS (modelo P2DZ)
 - [x] Projeto e implementação do controlador PI discreto com *anti-windup*
 - [x] Testes de seguimento de referência e perturbação em degrau
-- [x] Projeto e embarque de observador de estados para rejeição de perturbações senoidais e triangulares
+- [x] Projeto e embarque de observador de estados e controlador com canal integral (sistema aumentado) para rejeição de perturbações senoidais e triangulares
+- [x] Testes de seguimento de referência e perturbação em degrau com observador senoidal
 
 ## Estrutura do Repositório
 * [`/firmware`](./firmware) — Código-fonte embarcado (C/C++ para ESP32)
