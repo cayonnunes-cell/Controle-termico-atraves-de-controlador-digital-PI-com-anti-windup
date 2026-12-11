@@ -1,11 +1,18 @@
 # Controle-termico-atraves-de-controlador-digital-PI-com-anti-windup
 Simulacao, desenvolvimento e prototipagem de circuito de aquecimento controlado de sensor de temperatura, atraves de controlador digital PI com anti-windup implementado em ESP32 e observador para rejeicao de perturbacoes por ventoinha de ar.
-Sistema de controle em malha fechada desenvolvido para a disciplina de **Controle Digital** (Engenharia de Controle e Automação – UnB). O projeto realiza a identificação experimental de uma planta térmica e o controle de temperatura via microcontrolador ESP32, com rejeição de perturbações externas geradas por fluxo de ar forçado.
+Sistema de controle em malha fechada desenvolvido para a disciplina de **Controle Digital** (Engenharia de Controle e Automação – UnB). O projeto realiza a identificação experimental de uma planta térmica e o controle de temperatura via microcontrolador ESP32, com rejeição de perturbações externas geradas por fluxo de ar forçado. O projeto e dividido em duas partes, a primeira onde foi projetado controlador PI com anti-windup para atendimento a especificações, sem rejeição de perturbação (apenas constante do canal integral), ja a segunda parte
+do projeto, implementou-se observador senoidal e reestruturou o controlador PI para espaco de estados com canal integral, com objetivo de rejeitar oerturbacao triangular.
 
 ## Arquitetura do Sistema
 * **Microcontrolador:** ESP32
 * **Atuação e Planta:** Resistores de potência (aquecimento por efeito Joule via PWM) e ventoinha para geração de perturbações térmicas
 * **Sensoriamento:** Sensor de temperatura analógico (LM35DZ)
+## Requisitos do Sistema (Para sistema sem observador senoidal e com observador senoidal)
+* P.O. [ºC] = 55 (Ambos)
+* MP [%] = 15 (Para sistema sem observador senoidal) e 10 (Para sistema com observador senoidal)
+* $T_P$ [s] = 25 (Especificação apenas do sistema sem observador senoidal)
+* $T_r$ [s] = 25 (Especificacao apenas do sistema com observador senoidal)
+* $\omega_0$ [rad/s] = 0.065 (Ambos)
 
 ## Etapas e Progresso
 - [x] Montagem da bancada e condicionamento de sinal do sensor
