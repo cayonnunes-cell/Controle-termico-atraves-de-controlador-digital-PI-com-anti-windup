@@ -6,6 +6,6 @@ simulação da resposta ao degrau dos controladores para satisfazer requisitos. 
   de 540, e 1 o sinal PWM de 690 que serao enviador para os resistores de aquecimento.
 * Script MATLAB em tempo real de monitoramento da porta serial, ler dados de temperatura do sensor, temperatura ambiente e sinal aplicado, plotando grafico e geracao de arquivo `ma31500.mat`
 * Script para identificação/fit por comando `procest` do MATLAB utilizando dados do arquivo `ma31500.mat`, modelo aproximado e parametros:
-  $$\frac{Y(s)}{U(s)}=\frac{K_p(T_zs+1)e^{T_ds}{(T_{p1}s+1)(T_{p2}s+1)}}$$
+  $$\frac{Y(s)}{U(s)}=\frac{K_p(T_zs+1)e^{T_ds}}{(T_{p1}s+1)(T_{p2}s+1)}$$
 ## Arquivos
 
