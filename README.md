@@ -33,4 +33,4 @@ do projeto, implementou-se observador senoidal e reestruturou o controlador PI p
 
 ## Documentação e Links Relacionados
 * [Relatório Técnico Completo (PDF)](./docs/relatorio_controle_digital.pdf)
-* [Roteiros (1 e 2)](./docs)
+* [Roteiros (1 e 2)](./docs/roteiros)
