@@ -18,5 +18,5 @@ utilizando a Arduino IDE e a placa ESP32 DevKit.
 <p align="center">
   <img src="./imagens/logo_espressif.png" alt="Espressif" height="500">
        
-  <img src="./imagens/logo_arduinoIDE.png" alt="Arduino IDE" height="490">
+  <img src="./imagens/logo_arduinoIDE.png" alt="Arduino IDE" height="100">
 </p>
