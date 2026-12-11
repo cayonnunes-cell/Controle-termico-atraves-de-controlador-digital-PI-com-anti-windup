@@ -16,7 +16,7 @@ utilizando a Arduino IDE e a placa ESP32 DevKit.
 * todo o ensaio, como complemento, também foi feito uma simulação com sinais PWM de 16 bits para aquecimento dos resistores e chaveamento da ventoinha.
 * Para visualização em tempo real foi utilizado o script python `import serial_Prj2Cdig_grupo3.py`, o código nessa pasta contem toda a estrutura básica, para alguns firmwares, algumas modificações foram feitas, mas não são pertinentes.
 <p align="center">
-  <img src="./imagens/logo_espressif.png" alt="Espressif" height="100">
+  <img src="./imagens/logo_espressif.png" alt="Espressif" height="500">
        
-  <img src="./imagens/logo_arduinoIDE.png" alt="Arduino IDE" height="90">
+  <img src="./imagens/logo_arduinoIDE.png" alt="Arduino IDE" height="490">
 </p>
