@@ -8,7 +8,7 @@ simulação da resposta ao degrau dos controladores para satisfazer requisitos. 
 * Script para identificação/fit por comando `procest` do MATLAB utilizando dados do arquivo `ma31500.mat`, modelo aproximado e parametros:
   
   $$\displaystyle
-  \frac{Y(s)}{U(s)}=\frac{K_p(T_zs+1)e^{T_ds}}{(T_{p1}s+1)(T_{p2}s+1)}
+  \frac{Y(s)}{U(s)}=\frac{K_p(T_zs+1)e^{-T_ds}}{(T_{p1}s+1)(T_{p2}s+1)}
   $$
 ## Arquivos
 
